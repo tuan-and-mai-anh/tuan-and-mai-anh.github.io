@@ -292,7 +292,7 @@ a {
   white-space: nowrap;
 }
 
-.site-nav a:not(.nav-rsvp)::after {
+.site-nav a::after {
   position: absolute;
   right: 0;
   bottom: -0.35rem;
@@ -307,12 +307,6 @@ a {
 .site-nav a:hover::after,
 .site-nav a:focus-visible::after {
   transform: scaleX(1);
-}
-
-.nav-rsvp {
-  padding: 0.62rem 1.25rem;
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  border-radius: 999px;
 }
 
 .menu-toggle {
@@ -533,8 +527,7 @@ a {
   text-align: center;
 }
 
-.section-heading h2,
-.rsvp-card h2 {
+.section-heading h2 {
   margin: 0 0 1rem;
   font-family: var(--serif);
   font-size: clamp(3rem, 6vw, 5.5rem);
@@ -717,13 +710,11 @@ html[lang="vi"] .song-heading-single h2 {
     gap: 1rem;
   }
 
-  .schedule-event-group .timeline-time,
-  .schedule-rsvp-vi .rsvp-deadline-vi {
+  .schedule-event-group .timeline-time {
     font-size: clamp(1.4rem, 2.5vw, 1.75rem);
   }
 
-  .schedule-event-group .timeline-title,
-  .schedule-rsvp-vi .timeline-title {
+  .schedule-event-group .timeline-title {
     font-size: clamp(1.55rem, 2.5vw, 2rem);
   }
 }
@@ -740,8 +731,7 @@ html[lang="vi"] .song-heading-single h2 {
   text-align: right;
 }
 
-.timeline-time,
-.rsvp-deadline-vi {
+.timeline-time {
   font-family: var(--serif);
   font-size: 2rem;
 }
@@ -871,103 +861,8 @@ html[lang="vi"] .song-heading-single h2 {
   background: var(--wine);
 }
 
-.rsvp {
-  padding-top: clamp(4rem, 8vw, 7rem);
-  padding-bottom: clamp(4rem, 8vw, 7rem);
-  background: var(--paper-deep);
-}
-
-.rsvp-card {
-  width: min(100%, 58rem);
-  margin: 0 auto;
-  padding: clamp(3rem, 7vw, 6rem);
-  border: 1px solid var(--line);
-  text-align: center;
-  background: rgba(255, 255, 255, 0.52);
-}
-
-.rsvp-card p:not(.eyebrow) {
-  max-width: 35rem;
-  margin: 0 auto 2rem;
-  color: var(--muted);
-}
-
 .section-heading h2.vi-display-heading {
   font-size: var(--vi-display-heading-size);
-}
-
-.schedule-rsvp-vi {
-  display: flex;
-  width: min(100%, 68rem);
-  align-items: center;
-  flex-direction: column;
-  margin: clamp(3rem, 5vw, 4rem) auto 0;
-  padding-top: clamp(2rem, 4vw, 3rem);
-  border-top: 1px solid rgba(255, 255, 255, 0.24);
-  text-align: center;
-}
-
-.schedule-rsvp-vi .rsvp-copy-display {
-  width: 100%;
-  max-width: 56rem;
-  margin-right: auto;
-  margin-left: auto;
-  font-family: var(--serif);
-  font-weight: 400;
-  letter-spacing: -0.025em;
-  text-align: center;
-  text-wrap: balance;
-}
-
-.schedule-rsvp-vi .rsvp-deadline-vi {
-  padding-top: 0;
-  margin-bottom: 1.75rem;
-  color: #d5a99b;
-  font-feature-settings: "lnum" 1, "onum" 0;
-  font-weight: 500;
-  font-variant-numeric: lining-nums;
-  line-height: 1.2;
-  letter-spacing: 0.035em;
-  text-align: center;
-  text-wrap: nowrap;
-  text-transform: none;
-  white-space: nowrap;
-}
-
-.schedule-rsvp-vi .rsvp-message-vi {
-  font-size: clamp(1.075rem, 2.5vw, 2rem);
-  line-height: 1.15;
-  text-wrap: nowrap;
-  white-space: nowrap;
-}
-
-.schedule-rsvp-vi p:not(.eyebrow) {
-  margin-top: 0;
-  margin-bottom: 2rem;
-  color: rgba(255, 255, 255, 0.76);
-}
-
-.schedule-rsvp-vi .button {
-  border-color: rgba(255, 255, 255, 0.34);
-  color: #fff;
-  background: rgba(255, 255, 255, 0.14);
-}
-
-.schedule-rsvp-vi .button:hover,
-.schedule-rsvp-vi .button:focus-visible {
-  border-color: rgba(255, 255, 255, 0.58);
-  background: rgba(255, 255, 255, 0.22);
-}
-
-.rsvp-card .button:focus-visible,
-.schedule-rsvp-vi .button:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
-}
-
-.rsvp-card .button:active,
-.schedule-rsvp-vi .button:active {
-  transform: translateY(0) scale(0.98);
 }
 
 .travel-grid {
@@ -1466,13 +1361,6 @@ footer a {
     text-transform: none;
   }
 
-  .nav-rsvp {
-    font-family: var(--sans) !important;
-    font-size: 0.75rem !important;
-    letter-spacing: 0.13em !important;
-    text-transform: uppercase !important;
-  }
-
   .hero h1 {
     flex-direction: column;
     gap: 0.15em;
@@ -1513,8 +1401,7 @@ footer a {
     gap: 1rem;
   }
 
-  .timeline-time,
-  .schedule-rsvp-vi .rsvp-deadline-vi {
+  .timeline-time {
     font-size: 1.5rem;
   }
 
@@ -1622,13 +1509,8 @@ footer a {
     gap: 0.8rem;
   }
 
-  .timeline-time,
-  .schedule-rsvp-vi .rsvp-deadline-vi {
+  .timeline-time {
     font-size: 1.2rem;
-  }
-
-  .schedule-rsvp-vi .rsvp-deadline-vi {
-    font-size: 1.19375rem;
   }
 
   .timeline-item h3 {
@@ -1637,10 +1519,6 @@ footer a {
 }
 
 @media (max-width: 379px) {
-  .schedule-rsvp-vi .rsvp-message-vi {
-    font-size: 0.95rem;
-  }
-
   .song-frame {
     aspect-ratio: auto;
   }
